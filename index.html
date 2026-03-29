@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTAL - More Than A Lifestyle</title>
+    
+    <!-- EXTERNAL LINKS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;700;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+    
+    <!-- CSS STYLES -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo-container">
+            <div class="logo-circle">
+                <img src="IMG-20260115-WA0042.jpg" alt="MTAL Logo">
+            </div>
+            <div>
+                <div class="logo-text" style="font-family: 'Poppins', sans-serif;">MTAL</div>
+                <div class="tagline">MORE THAN A LIFESTYLE</div>
+            </div>
+        </div>
+        
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="#collections" class="nav-link">COLLECTIONS</a>
+                <a href="#about" class="nav-link">ABOUT US</a>
+                <a href="#contact" class="nav-link">CONTACT</a>
+            </div>
+            <button class="cart-button" id="cartBtn">
+                CART <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title floating">ELEVATED ESSENTIALS</h1>
+            <p class="hero-subtitle">Where futuristic refinement meets grounded minimalism. Crafted from the tension between organic and engineered. Our signature palette—anchor black, silver white, mineral beige, and dark ash grey—creates versatile sophistication.</p>
+            <button class="cta-button">EXPLORE COLLECTIONS</button>
+        </div>
+        <div class="hero-image"></div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products" id="collections">
+        <h2 class="section-title">THE COLLECTIONS</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('WhatsApp\ Image\ 2026-01-23\ at\ 3.34.49\ PM.jpeg')"></div>
+                <div class="product-info">
+                    <h3 class="product-name">NOT FASHION EXPRESSION (WHITE)</h3>
+                        <p class="product-price">₦15,000</p>
+
+                    <div class="quantity-controls">
+                        <button class="quantity-btn minus" data-product="1">-</button>
+                        <span class="quantity-display" id="quantity-1">0</span>
+                        <button class="quantity-btn plus" data-product="1">+</button>
+                    </div>
+                    <button class="add-to-cart" data-product="1">ADD TO CART</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('WhatsApp\ Image\ 2026-01-23\ at\ 3.34.44\ PM.jpeg')"></div>
+                <div class="product-info">
+                    <h3 class="product-name">NOT FASHION EXPRESSION (BLACK)</h3>
+                    <p class="product-price">₦15,000</p>
+
+                    <div class="quantity-controls">
+                        <button class="quantity-btn minus" data-product="2">-</button>
+                        <span class="quantity-display" id="quantity-2">0</span>
+                        <button class="quantity-btn plus" data-product="2">+</button>
+                    </div>
+                    <button class="add-to-cart" data-product="2">ADD TO CART</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2 class="about-title">MORE THAN A LIFESTYLE</h2>
+                <p class="about-description">
+                    MTAL was born from the intersection of architectural precision and organic fluidity. We believe clothing should serve as a second skin—adaptive, intelligent, and expressive of one's deepest identity.
+                </p>
+                <p class="about-description">
+                    Our design philosophy rejects fast fashion in favor of intentional creation. Each piece is developed through a meticulous process that balances form, function, and emotional resonance. We work with premium fabrics that age with character, developing unique patinas over time.
+                </p>
+                <p class="about-highlight">
+                    "We don't design clothes; we design experiences."
+                </p>
+                <p class="about-description">
+                    Our collections are curated for those who move between worlds—the creative professional, the urban explorer, the contemplative innovator. MTAL pieces are designed to transition seamlessly from studio meetings to gallery openings, from city streets to creative sanctuaries.
+                </p>
+            </div>
+            <div class="about-image" style="background-image: url('IMG-20260115-WA0042.jpg')"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER - TIKTOK & INSTAGRAM -->
+    <footer id="contact">
+        <div class="footer-logo">MTAL</div>
+        <div class="footer-tagline">MORE THAN A LIFESTYLE</div>
+        <p class="footer-description">Designed for the space between dawn and daylight</p>
+        <p class="footer-phone"><i class="fas fa-phone"></i> Phone: 07040852893</p>
+        
+        <div class="social-containers">
+            <div class="tiktok-container">
+                <a href="https://www.tiktok.com/@gss_thebrand?_r=1&_t=ZS-93IX0viZmY3" 
+                   class="tiktok-link" 
+                   target="_blank" 
+                   id="tiktokBtn">
+                    <div class="tiktok-icon">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                </a>
+                <div class="tiktok-text">
+                    FOLLOW US ON <span class="tiktok-handle">TIKTOK</span>
+                    <p class="tiktok-tagline">@gss_thebrand for exclusive content</p>
+                </div>
+            </div>
+
+            <div class="instagram-container">
+                <a href="https://www.instagram.com/gss_dbrand?igsh=bjA1emd6aHI4eGgx" 
+                   class="instagram-link" 
+                   target="_blank" 
+                   id="instagramBtn">
+                    <div class="instagram-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </a>
+                <div class="instagram-text">
+                    FOLLOW US ON <span class="instagram-handle">INSTAGRAM</span>
+                    <p class="instagram-tagline">@gss_thebrand for exclusive content</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CART MODAL -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2 class="cart-title">YOUR CART</h2>
+                <button class="close-cart" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be dynamically inserted here -->
+                <div class="cart-empty">Your cart is empty</div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>TOTAL ITEMS:</span>
+                    <span id="totalItems">0</span>
+                </div>
+                <button class="order-now" id="orderNowBtn">ORDER NOW</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+     <script src="script.js"></script>
+</body>
+</html>
